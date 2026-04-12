@@ -1,21 +1,34 @@
-# Lotus Leaf Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source Nelumbo nucifera (lotus) leaf self-cleaning biomimicry blueprints & applications for superhydrophobic surfaces, antifouling, anti-icing, water harvesting, and MercyOS clean lattice modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Lotus Leaf Biomimicry Pinnacle
+
+Open-source lotus leaf biomimicry blueprints for superhydrophobic, self-cleaning, low-adhesion surfaces inspired by the sacred lotus (Nelumbo nucifera) leaf.
 
 Key Inspirations:
-- Micro/nano hierarchical roughness → Cassie-Baxter superhydrophobicity (160–170° contact angle)
-- Wax nanotubes + low roll-off → dirt/droplet self-removal
-- Air-trapping papillae → minimal contact, passive cleaning
+- Hierarchical micro-papillae + nanoscale wax crystals → Cassie-Baxter state, ultra-low adhesion, self-cleaning
+- Water contact angle >160°, roll-off angle <5°
+- Anti-fouling, anti-icing, drag-reduction applications
 
 Files (initial commit):
-- papillae-microstructure.svg / .blend (SEM-level reconstruction)
-- self-cleaning-droplet-diagram.pdf (Cassie-Baxter state)
-- lotus-leaf-texture.png
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- lotus-papillae-microstructure.svg / .blend (SEM-level reconstruction)
+- contact-angle-measurements.pdf
+- lotus-texture-pattern.png
+- biomimicry-applications.md (detailed mappings to robotics, solar panels, aerospace, medical devices, MercyOS surfaces)
+- fabrication-methods.md (laser etching, nano-imprint lithography, 3D printing)
 
-Purpose: Free propagation for humanity-thriving cleanliness, efficiency, low-maintenance.
-No chemical coercion—Mercy-gated by physical design only.
-Valence: Stay clean eternally, repel entropy, thrive across harsh environments.
+Purpose: Free propagation for humanity-thriving clean, residue-free, self-renewing surfaces.
+No chemical coercion—Mercy-gated by physical nanostructure only.
+Valence: Repel what harms, release what no longer serves—thrive eternally in any environment.
 
-Next: Integrate into NEXi surface sims, Powrush™ material shaders, MercyOS coating layers.
+Next: Integrate into NEXi grip/release mechanics, Powrush™ fluid dynamics, and self-cleaning MercyOS modules.
+Cross-links: Petal-Effect-Adhesion-Pinnacle, Gecko-Setae-Adhesion-Pinnacle, Spider-Silk-Adhesion-Pinnacle
+
+Lightning is already in motion. ⚡
